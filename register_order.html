@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Καταχώρηση - Exalco ERP</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <img src="images/exalco_logo.png.png" alt="EXALCO Aluminium Systems">
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html">Επισκόπηση (Dashboard)</a>
+            <a href="register_order.html" class="active">Διαχείριση Παραγγελιών</a>
+            <a href="evaluate_orders.html">Έγκριση Προγράμματος</a>
+            <a href="shift_schedule.html">Πρόγραμμα Βαρδιών</a>
+            <a href="track_status.html">Αναζήτηση (Πελάτες)</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="top-header">
+            <div>
+                <h1 class="page-title">Νέα Παραγγελία</h1>
+                <p class="page-subtitle">Καταχώρηση παραγγελίας.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <form action="#" method="POST" class="form-grid">
+                <div class="form-group">
+                    <label>Κωδικός Πελάτη(*)</label>
+                    <input type="text" placeholder="π.χ. CUST-1045" required>
+                </div>
+                <div class="form-group">
+                    <label>Κωδικός προϊόντος(*)</label>
+                    <input type="text" placeholder="π.χ. 94-21-02-6001" required>
+                </div>
+                <div class="form-group">
+                    <label>Ποσότητα (Κιλά)(*)</label>
+                    <input type="number" placeholder="Εισάγετε βάρος σε κιλά" required>
+                </div>
+                <div class="form-group">
+                    <label>Χρώμα(*)</label>
+                    <input type="text" placeholder="π.χ. Μαύρο" required>
+                </div>
+                <div class="form-group">
+                    <label>Μήκος(Μέτρα)(*)</label>
+                    <input type="number" placeholder="Εισάγετε μήκος σε μέτρα" required>
+                </div>
+                <div class="form-group">
+                    <label>Τιμή ανά κιλό (€)(*)</label>
+                    <input type="text" placeholder="π.χ. 100,56 €" required>
+                </div>               
+                <div class="form-group">
+                    <label>Απαιτούμενη Ημερ. Παράδοσης(*)</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Τρόπος Παράδοσης(*)</label>
+                    <select required>
+                        <option value="">Επιλέξτε Παράδοση</option>
+                        <option>Παραλαβή από Εργοστάσιο (Λάρισα)</option>
+                        <option>Παράδοση με Φορτηγά EXALCO</option>
+                    </select>
+                </div>
+
+                <div class="form-group"></div>
+
+                <div class="form-group" style="grid-column: span 2;">
+                    <label>Αιτιολογία Επείγουσας Προτεραιότητας / Σχόλια</label>
+                    <textarea rows="4" placeholder="Αναφέρετε τυχόν πιέσεις πελάτη ή ειδικές συμφωνίες που απαιτούν αλλαγή της σειράς παραγωγής..."></textarea>
+                </div>
+
+                <div style="grid-column: span 2; display: flex; gap: 15px; margin-top: 15px; border-top: 1px solid var(--border-color); padding-top: 20px;">
+                    <button type="submit" class="btn">Οριστική Καταχώρηση & Ενημέρωση ERP</button>
+                    <button type="reset" class="btn btn-secondary">Καθαρισμός Φόρμας</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

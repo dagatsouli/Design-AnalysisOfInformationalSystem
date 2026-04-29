@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Exalco ERP - Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <img src="images/exalco_logo.png.png" alt="EXALCO Aluminium Systems">
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="active">Επισκόπηση (Dashboard)</a>
+            <a href="register_order.html">Διαχείριση Παραγγελιών</a>
+            <a href="evaluate_orders.html">Έγκριση Προγράμματος</a>
+            <a href="shift_schedule.html">Πρόγραμμα Βαρδιών</a>
+            <a href="track_status.html">Αναζήτηση (Πελάτες)</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="top-header">
+            <div>
+                <h1 class="page-title">Επισκόπηση Συστήματος</h1>
+                <p class="page-subtitle">Συγκεντρωτικά στοιχεία λειτουργίας του ERP.</p>
+            </div>
+        </div>
+
+        <div class="form-grid">
+            <div class="card" style="border-top-color: #1e293b;">
+                <h3 style="margin-top: 0;">Εκκρεμείς Εγκρίσεις</h3>
+                <p style="font-size: 36px; font-weight: bold; margin: 10px 0; color: var(--exalco-red);">6</p>
+                <p style="color: var(--text-muted); font-size: 13px;">Αναμένουν το Production Planning Dept.</p>
+            </div>
+            <div class="card" style="border-top-color: #1e293b;">
+                <h3 style="margin-top: 0;">Ενεργές Βάρδιες</h3>
+                <p style="font-size: 36px; font-weight: bold; margin: 10px 0;">12</p>
+                <p style="color: var(--text-muted); font-size: 13px;">Γραμμές Διέλασης & Ανοδίωσης</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 style="margin-top: 0;">Πρόσφατη Δραστηριότητα</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Κωδικός</th>
+                        <th>Πελάτης</th>
+                        <th>Κατάσταση</th>
+                        <th>Ώρα</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ORD-8801</strong></td>
+                        <td>Κατασκευαστική Α.Ε.</td>
+                        <td>Μετάβαση σε Παραγωγή</td>
+                        <td>Σήμερα, 10:45</td>
+                    </tr>
+                    <tr>
+                        <td><strong>ORD-8802</strong></td>
+                        <td>Έμπορος Αλουμινίου LTD</td>
+                        <td>Αίτημα Επείγουσας Αλλαγής</td>
+                        <td>Χθες, 14:30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

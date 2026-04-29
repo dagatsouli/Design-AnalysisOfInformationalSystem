@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Κατάσταση - Exalco Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <img src="images/exalco_logo.png.png" alt="EXALCO Aluminium Systems">
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html">Επισκόπηση (Dashboard)</a>
+            <a href="register_order.html">Διαχείριση Παραγγελιών</a>
+            <a href="evaluate_orders.html">Έγκριση Προγράμματος</a>
+            <a href="shift_schedule.html">Πρόγραμμα Βαρδιών</a>
+            <a href="track_status.html" class="active">Αναζήτηση (Πελάτες)</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="top-header">
+            <div>
+                <h1 class="page-title">Portal Πελατών</h1>
+                <p class="page-subtitle">Παρακολούθηση της παραγγελίας σας σε πραγματικό χρόνο.</p>
+            </div>
+        </div>
+
+        <div class="card" style="display: flex; gap: 15px; align-items: flex-end; border-top-color: var(--sidebar-bg);">
+            <div class="form-group" style="flex: 1;">
+                <label>Αριθμός Παραγγελίας</label>
+                <input type="text" placeholder="Εισάγετε τον κωδικό π.χ. ORD-8801">
+            </div>
+            <button class="btn">Αναζήτηση</button>
+        </div>
+
+        <div class="card">
+            <h3 style="margin-top: 0; margin-bottom: 20px;">Αποτελέσματα: <span style="color: var(--exalco-red);">ORD-8801</span></h3>
+            
+            <table style="width: 50%;">
+                <tbody>
+                    <tr>
+                        <td style="color: var(--text-muted); font-weight: 600; width: 40%;">Στάδιο:</td>
+                        <td><strong>Σε Παραγωγή (Γραμμή Διέλασης)</strong></td>
+                    </tr>
+                    <tr>
+                        <td style="color: var(--text-muted); font-weight: 600;">Ημερ. Παράδοσης:</td>
+                        <td>28 Μαΐου 2026</td>
+                    </tr>
+                    <tr>
+                        <td style="color: var(--text-muted); font-weight: 600;">Sales Inspector:</td>
+                        <td>Κωνσταντίνος Θαλασσινός</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

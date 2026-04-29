@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Έγκριση - Exalco ERP</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="sidebar-logo">
+            <img src="images/exalco_logo.png.png" alt="EXALCO Aluminium Systems">
+        </div>
+        <nav class="sidebar-nav">
+            <a href="index.html">Επισκόπηση (Dashboard)</a>
+            <a href="register_order.html">Διαχείριση Παραγγελιών</a>
+            <a href="evaluate_orders.html" class="active">Έγκριση Προγράμματος</a>
+            <a href="shift_schedule.html">Πρόγραμμα Βαρδιών</a>
+            <a href="track_status.html">Αναζήτηση (Πελάτες)</a>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="top-header">
+            <div>
+                <h1 class="page-title">Αξιολόγηση Προσχεδίου Παραγωγής</h1>
+                <p class="page-subtitle">Βελτιστοποιημένη κατανομή παραγγελιών στις 6 γραμμές διέλασης.</p>
+            </div>
+        </div>
+
+        <div class="form-grid" style="margin-bottom: 25px;">
+            <div class="card" style="border-top-color: #10b981; padding: 15px;">
+                <label style="font-size: 11px;">Status Αλγορίθμου & Σκορ</label>
+                <div style="color: #10b981; font-weight: bold; font-size: 18px;">96% Βελτιστοποίηση</div>
+                <p style="font-size: 12px; color: var(--text-muted); margin-top: 5px;">Το σύστημα εντόπισε τη βέλτιστη διανομή βάσει των αλγορίθμων βελτιστοποίησης.</p>
+            </div>
+            <div class="card" style="border-top-color: #3b82f6; padding: 15px;">
+                <label style="font-size: 11px;">Εξωτερικές Παράμετροι</label>
+                <div style="display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap;">
+                    <span style="background: #eff6ff; color: #1e40af; padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: 600;">Α' ΥΛΕΣ: ΕΠΑΡΚΕΙΣ </span>
+                    <span style="background: #eff6ff; color: #1e40af; padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: 600;">ΕΝΕΡΓΕΙΑ: NORMAL </span>
+                    <span style="background: #eff6ff; color: #1e40af; padding: 4px 8px; border-radius: 4px; font-size: 10px; font-weight: 600;">ΦΟΡΤΟΣ: 82% </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3 style="margin-top: 0; margin-bottom: 20px;">Προτεινόμενο Πλάνο Παραγωγής (Ημερήσιο)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID Παραγγελίας</th>
+                        <th>Πελάτης</th>
+                        <th>Γραμμή Διέλασης</th>
+                        <th>Ποσότητα / Είδος</th>
+                        <th>Σκορ Βελτιστοποίησης</th>
+                        <th>Ενέργειες</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>ORD-8802</strong></td>
+                        <td>Έμπορος Αλουμινίου LTD </td>
+                        <td><span style="font-weight: bold;">Γραμμή 1</span></td>
+                        <td>30 Κιλά 95-06-07-6003 <span style="color:var(--exalco-red); font-weight: bold;">(Επείγον)</span></td>
+                        <td>99%</td>
+                        <td>
+                            <div style="display: flex; gap: 5px;">
+                                <button class="btn" style="padding: 6px 12px;">Έγκριση</button>
+                                <button class="btn btn-secondary" style="padding: 6px 10px; font-size: 11px;">Τροποποίηση</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>ORD-8801</strong></td>
+                        <td>Κατασκευαστική Α.Ε.</td>
+                        <td><span style="font-weight: bold;">Γραμμή 2</span></td>
+                        <td>15 Κιλά - 96-03-07-6005</td>
+                        <td>94%</td>
+                        <td>
+                            <div style="display: flex; gap: 5px;">
+                                <button class="btn" style="padding: 6px 12px;">Έγκριση</button>
+                                <button class="btn btn-secondary" style="padding: 6px 10px; font-size: 11px;">Τροποποίηση</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>ORD-8803</strong></td>
+                        <td>Αρχιτεκτονική Ο.Ε.</td>
+                        <td><span style="font-weight: bold;">Γραμμή 6</span></td>
+                        <td>100 Κιλά - 97-06-02-6001</td>
+                        <td>91%</td>
+                        <td>
+                            <div style="display: flex; gap: 5px;">
+                                <button class="btn" style="padding: 6px 12px;">Έγκριση</button>
+                                <button class="btn btn-secondary" style="padding: 6px 10px; font-size: 11px;">Τροποποίηση</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>ORD-8804</strong></td>
+                        <td>Βιομηχανικά Έργα Α.Ε.</td>
+                        <td><span style="font-weight: bold;">Γραμμή 4</span></td>
+                        <td>40 Κιλά - 97-08-09-6003</td>
+                        <td>88%</td>
+                        <td>
+                            <div style="display: flex; gap: 5px;">
+                                <button class="btn" style="padding: 6px 12px;">Έγκριση</button>
+                                <button class="btn btn-secondary" style="padding: 6px 10px; font-size: 11px;">Τροποποίηση</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>ORD-8805</strong></td>
+                        <td>Hotel Construction Group </td>
+                        <td><span style="font-weight: bold;">Γραμμή 3</span></td>
+                        <td>25 Κιλά - 97-08-04-6006</td>
+                        <td>92%</td>
+                        <td>
+                            <div style="display: flex; gap: 5px;">
+                                <button class="btn" style="padding: 6px 12px;">Έγκριση</button>
+                                <button class="btn btn-secondary" style="padding: 6px 10px; font-size: 11px;">Τροποποίηση</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>ORD-8806</strong></td>
+                        <td>Aluminum Traders SA</td>
+                        <td><span style="font-weight: bold;">Γραμμή 5</span></td>
+                        <td>20 Κιλά - 93-07-07-6008</td>
+                        <td>89%</td>
+                        <td>
+                            <div style="display: flex; gap: 5px;">
+                                <button class="btn" style="padding: 6px 12px;">Έγκριση</button>
+                                <button class="btn btn-secondary" style="padding: 6px 10px; font-size: 11px;">Τροποποίηση</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div style="margin-top: 30px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 20px;">
+                <p style="font-size: 13px; color: var(--text-muted);">* Το Σκορ Βελτιστοποίησης υπολογίζεται με βάση τη διαθεσιμότητα υλικών, το κόστος ενέργειας και τη στρατηγική σημασία του πελάτη.</p>
+                <button class="btn" style="padding: 12px 30px;">Οριστικοποίηση Ημερήσιου Προγράμματος</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
